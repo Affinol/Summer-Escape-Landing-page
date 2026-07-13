@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+    <symbol
+        id="snowflake"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <path d="M12 2v20"/>
+        <path d="M2 12h20"/>
+        <path d="M4.9 4.9l14.2 14.2"/>
+        <path d="M19.1 4.9L4.9 19.1"/>
+        <path d="M9 5l3 3 3-3"/>
+        <path d="M9 19l3-3 3 3"/>
+        <path d="M5 9l3 3-3 3"/>
+        <path d="M19 9l-3 3 3 3"/>
+    </symbol>
+
+    <symbol
+        id="shield"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <path d="M12 3l7 3v5c0 5-3.2 8-7 10-3.8-2-7-5-7-10V6l7-3z"/>
+        <path d="M9 12l2 2 4-4"/>
+    </symbol>
+
+    <symbol
+        id="truck"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <rect x="2" y="7" width="11" height="9"/>
+        <path d="M13 10h4l3 3v3h-7"/>
+        <circle cx="7" cy="18" r="2"/>
+        <circle cx="18" cy="18" r="2"/>
+        <path d="M13 16H9"/>
+    </symbol>
+
+    <symbol
+        id="leaf"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <path d="M20 4C10 4 5 9 5 15c0 3 2 5 5 5 6 0 10-5 10-16z"/>
+        <path d="M7 17c3-4 7-7 11-9"/>
+    </symbol>
+
+    <symbol
+    id="logo"
+    viewBox="0 0 64 64"
+    fill="none"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+>
+        <path
+            d="M8 34A24 24 0 0 1 56 34"
+            stroke="#F5A623"
+            stroke-width="3"
+        />
+
+        <path
+            d="M56 34A24 24 0 0 1 8 34"
+            stroke="#12B8B0"
+            stroke-width="3"
+        />
+
+        <path
+            d="M22 34A10 10 0 0 1 42 34"
+            fill="#F5A623"
+            stroke="#F5A623"
+            stroke-width="2"
+        />
+
+        <path d="M32 14V19" stroke="#F5A623" stroke-width="2.5" />
+        <path d="M21.5 18.5L24.5 22" stroke="#F5A623" stroke-width="2.5" />
+        <path d="M42.5 18.5L39.5 22" stroke="#F5A623" stroke-width="2.5" />
+        <path d="M15 26L20 28" stroke="#F5A623" stroke-width="2.5" />
+        <path d="M49 26L44 28" stroke="#F5A623" stroke-width="2.5" />
+
+        <path
+            d="M10 37
+            C15 33 20 33 25 37
+            C30 41 35 41 40 37
+            C45 33 50 33 55 37"
+            stroke="#12B8B0"
+            stroke-width="3"
+        />
+
+        <path
+            d="M10 43
+            C15 39 20 39 25 43
+            C30 47 35 47 40 43
+            C45 39 50 39 55 43"
+            stroke="#12B8B0"
+            stroke-width="3"
+        />
+
+        <path
+            d="M13 49
+            C18 46 22 46 27 49
+            C32 52 37 52 42 49
+            C46 46 50 46 53 48"
+            stroke="#12B8B0"
+            stroke-width="3"
+        />
+    </symbol>
+</svg>
