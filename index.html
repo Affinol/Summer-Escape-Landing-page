@@ -30,34 +30,47 @@
 
                     <p>Добірка крутих товарів, які зроблять твоє літо<br> комфортним, яскравим і незабутнім.</p>
                     
-                    <svg class="qualityIcon" aria-hidden="true">
-                        <use href="img/icons/sprite.svg#snowflake"></use>
-                    </svg>
-                    <p>Охолодження<br>та комфорт</p>
-                    
-                    <svg class="qualityIcon" aria-hidden="true">
-                        <use href="img/icons/sprite.svg#shield"></use>
-                    </svg>
-                    <p>Преміальна<br>якість</p>
-                    
-                    <svg class="qualityIcon" aria-hidden="true">
-                        <use href="img/icons/sprite.svg#truck"></use>
-                    </svg>
-                    <p>Доставка<br>1-2 дні</p>
-                    
-                    <svg class="qualityIcon" aria-hidden="true">
-                        <use href="img/icons/sprite.svg#leaf"></use>
-                    </svg>
-                    <p>Безпечні<br>матеріали</p>
-                    
+                    <div class="advantages">
+                        <div class="advantage">
+                            <svg class="qualityIcon" aria-hidden="true">
+                                <use href="img/icons/sprite.svg#snowflake"></use>
+                            </svg>
+                        <p>Охолодження<br>та комфорт</p>
+                        </div>
+                        
+                        <div class="advantage">
+                        <svg class="qualityIcon" aria-hidden="true">
+                                <use href="img/icons/sprite.svg#shield"></use>
+                            </svg> 
+                            <p>Преміальна<br>якість</p>
+                        </div>
+                        
+                        <div class="advantage">
+                            <svg class="qualityIcon" aria-hidden="true">
+                                <use href="img/icons/sprite.svg#truck"></use>
+                            </svg>
+                            <p>Доставка<br>1-2 дні</p> 
+                        </div>
+                                        
+                        <div class="advantage">
+                            <svg class="qualityIcon" aria-hidden="true">
+                                <use href="img/icons/sprite.svg#leaf"></use>
+                            </svg>
+                            <p>Безпечні<br>матеріали</p>
+                        </div>
+                    </div>
+                                        
                     <a class="discountButton" href="#order">
                         Купити зі знижкою
                     </a>
-                    
+                                        
+                </div>
+                <div class="bannerAside">
                     <a class="buyButton" href="#order">
-                        Купити зараз
-                    </a>
-                    
+                            Купити зараз
+                            <img src="img/icons/phone-224-svgrepo-com.svg" alt="phone">
+                        </a>
+                        
                     <div class="discountInfo">
                         <p>Знижки до</p>
                         <p>-50 %</p>
@@ -67,6 +80,7 @@
                     </div>
                 </div>
             </section>
+          
         </header>
 
         <main>
@@ -76,7 +90,7 @@
                 </div>
             
                 <div class="qualities">
-                    <div>
+                    <div class="infoCard">
                         <svg class="qualityIcon" aria-hidden="true">
                             <use href="img/icons/sprite.svg#snowflake"></use>
                         </svg>
@@ -84,7 +98,7 @@
                         <p>Товари, що дарують<br>прохолоду у спекотні дні</p>
                     </div>
                     
-                    <div>
+                    <div class="infoCard">
                         <svg class="qualityIcon" aria-hidden="true">
                             <use href="img/icons/sprite.svg#shield"></use>
                         </svg>
@@ -92,7 +106,7 @@
                         <p>Міцні, безпечні<br>та довговічні матеріали</p>
                     </div>
                     
-                    <div>
+                    <div class="infoCard">
                         <svg class="qualityIcon" aria-hidden="true">
                             <use href="img/icons/sprite.svg#truck"></use>
                         </svg>
@@ -100,7 +114,7 @@
                         <p>Отримай своє замовлення<br>вже через 1-2 дні</p>
                     </div>
                     
-                    <div>
+                    <div class="infoCard">
                         <svg class="qualityIcon" aria-hidden="true">
                             <use href="img/icons/sprite.svg#leaf"></use>
                         </svg>
@@ -112,100 +126,112 @@
             
             <section class="products">
                 <article class="productNeckFan">
-                    <img src="img/photo_5370875179841559083_w.jpg" alt="Білий вентилятор на шию">
-                    <h2>Вентилятор на шию</h2>
-                    <ul>
-                        <li>10 рівнів швидкості обдуву</li>
-                        <li>Тиха робота та потужний потік повітря</li>
-                        <li>USB-C зарядка</li>
-                        <li>До 12 годин роботи</li>
-                        <li>Легкий - лише 260 г</li>
-                    </ul>
-                    <div class="buyButtonWrapper">
-                        <a class="buyButton" href="#order">
-                            Купити зараз
-                        </a>
+                    <img class="productImage" src="img/photo_5370875179841559083_w.jpg" alt="Білий вентилятор на шию">
+                    <div class="productContent">
+                        <h2>Вентилятор на шию</h2>
+                        <ul>
+                            <li>10 рівнів швидкості обдуву</li>
+                            <li>Тиха робота та потужний потік повітря</li>
+                            <li>USB-C зарядка</li>
+                            <li>До 12 годин роботи</li>
+                            <li>Легкий - лише 260 г</li>
+                        </ul>
+                        <div class="buyButtonWrapper">
+                            <a class="buyButton" href="#order">
+                                Купити зараз
+                            </a>
+                        </div>
                     </div>
                 </article>
                 
                 <article class="productIceForm">
-                    <img src="img/photo_5370875179841559082_w.jpg" alt="Силіконова форма для льоду">
-                    <h2>Великі кубики льоду</h2>
-                    <ul>
-                        <li>Гігантські кубики - тануть повільно</li>
-                        <li>Ідеально для напоїв, соків та коктейлів</li>
-                        <li>Харчовий силікон - легко виймати</li>
-                        <li>Безпечний матеріал, без BPA</li>
-                    </ul>
-                    <div class="buyButtonWrapper">
-                        <a class="buyButton" href="#order">
-                            Купити зараз
-                        </a>
+                    <img class="productImage" src="img/photo_5370875179841559082_w.jpg" alt="Силіконова форма для льоду">
+                    <div class="productContent">
+                        <h2>Великі кубики льоду</h2>
+                        <ul>
+                            <li>Гігантські кубики - тануть повільно</li>
+                            <li>Ідеально для напоїв, соків та коктейлів</li>
+                            <li>Харчовий силікон - легко виймати</li>
+                            <li>Безпечний матеріал, без BPA</li>
+                        </ul>
+                        <div class="buyButtonWrapper">
+                            <a class="buyButton" href="#order">
+                                Купити зараз
+                            </a>
+                        </div>
                     </div>
                 </article>
             
                 <article class="productFloatingChair">
-                    <img src="img/photo_5370875179841559081_w.jpg" alt="Надувне крісло для води">
-                    <h2>Надувне крісло для води</h2>
-                    <ul>
-                        <li>М'яке та зручне сидіння</li>
-                        <li>Підтримує спину та руки</li>
-                        <li>Ідеальне для басейну та моря</li>
-                        <li>Легко надувається та зберігається</li>
-                    </ul>
-                    <div class="buyButtonWrapper">
-                        <a class="buyButton" href="#order">
-                            Купити зараз
-                        </a>
+                    <img class="productImage" src="img/photo_5370875179841559081_w.jpg" alt="Надувне крісло для води">
+                    <div class="productContent">
+                        <h2>Надувне крісло для води</h2>
+                        <ul>
+                            <li>М'яке та зручне сидіння</li>
+                            <li>Підтримує спину та руки</li>
+                            <li>Ідеальне для басейну та моря</li>
+                            <li>Легко надувається та зберігається</li>
+                        </ul>
+                        <div class="buyButtonWrapper">
+                            <a class="buyButton" href="#order">
+                                Купити зараз
+                            </a>
+                        </div>
                     </div>
                 </article>
             
                 <article class="productCoolingMat">
-                    <img src="img/photo_5370875179841559080_w.jpg" alt="Охолоджувальний килимок">
-                    <h2>Охолоджувальний килимок</h2>
-                    <ul>
-                        <li>Допомагає тварині охолоджуватися</li>
-                        <li>Нетоксичний гель всередині</li>
-                        <li>Складається та легко миється</li>
-                        <li>Підходить для дому та подорожей</li>
-                    </ul>
-                    <div class="buyButtonWrapper">
-                        <a class="buyButton" href="#order">
-                            Купити зараз
-                        </a>
+                    <img class="productImage" src="img/photo_5370875179841559080_w.jpg" alt="Охолоджувальний килимок">
+                    <div class="productContent">
+                        <h2>Охолоджувальний килимок</h2>
+                        <ul>
+                            <li>Допомагає тварині охолоджуватися</li>
+                            <li>Нетоксичний гель всередині</li>
+                            <li>Складається та легко миється</li>
+                            <li>Підходить для дому та подорожей</li>
+                        </ul>
+                        <div class="buyButtonWrapper">
+                            <a class="buyButton" href="#order">
+                                Купити зараз
+                            </a>
+                        </div>
                     </div>
                 </article>
             
                 <article class="productCampingCookware">
-                    <img src="img/photo_5370875179841559079_w.jpg" alt="Набір посуду для кемпінгу">
-                    <h2>Набір посуду для кемпінгу</h2>
-                    <ul>
-                        <li>Міцний та легкий алюміній</li>
-                        <li>Компактний набір</li>
-                        <li>Підходить для газових плит</li>
-                        <li>Легко мити та зберігати</li>
-                    </ul>
-                    <div class="buyButtonWrapper">
-                        <a class="buyButton" href="#order">
-                            Купити зараз
-                        </a>
-                    </div>
+                    <img class="productImage" src="img/photo_5370875179841559079_w.jpg" alt="Набір посуду для кемпінгу">
+                    <div class="productContent">
+                        <h2>Набір посуду для кемпінгу</h2>
+                        <ul>
+                            <li>Міцний та легкий алюміній</li>
+                            <li>Компактний набір</li>
+                            <li>Підходить для газових плит</li>
+                            <li>Легко мити та зберігати</li>
+                        </ul>
+                        <div class="buyButtonWrapper">
+                            <a class="buyButton" href="#order">
+                                Купити зараз
+                            </a>
+                        </div>
+                    </div>   
                 </article>
                 
                 <article class="productBeachUmbrella">
-                    <img src="img/photo_5370875179841559078_w.jpg" alt="Пляжна парасолька">
-                    <h2>Пляжна парасолька</h2>
-                    <ul>
-                        <li>Захист від сонця UV 50+</li>
-                        <li>Великий діаметр - 2,2 м</li>
-                        <li>Легка конструкція</li>
-                        <li>Регульований кут нахилу</li>
-                    </ul>
-                    <div class="buyButtonWrapper">
-                        <a class="buyButton" href="#order">
-                            Купити зараз
-                        </a>
-                    </div>
+                    <img class="productImage" src="img/photo_5370875179841559078_w.jpg" alt="Пляжна парасолька">
+                    <div class="productContent">
+                        <h2>Пляжна парасолька</h2>
+                        <ul>
+                            <li>Захист від сонця UV 50+</li>
+                            <li>Великий діаметр - 2,2 м</li>
+                            <li>Легка конструкція</li>
+                            <li>Регульований кут нахилу</li>
+                        </ul>
+                        <div class="buyButtonWrapper">
+                            <a class="buyButton" href="#order">
+                                Купити зараз
+                            </a>
+                        </div>
+                    </div> 
                 </article>
             </section>
             
@@ -214,51 +240,70 @@
                     <h2>Що кажуть наші клієнти</h2>
                 </div>
                 
-                <div class="clientReview">
+                <div class="clientWrapper">
                     <div class="client">
                         <img src="img/photo_5370875179841559077_y.jpg" alt="Олена, Київ">
-                        <p>Олена, Київ</p>
-                        <p>Вентилятор просто супер! Легкий, потужний і дійсно рятує у спеку. Рекомендую!</p>
+                        <div class="clientContent">
+                            <h2>Олена, Київ</h2>
+                            <p>Вентилятор просто супер! Легкий, потужний і дійсно рятує у спеку. Рекомендую!</p>
+                        </div>
                     </div>
-                
+                    
                     <div class="client">
                         <img src="img/photo_5370875179841559076_y.jpg" alt="Ігор, Львів">
-                        <p>Ігор, Львів</p>
-                        <p>Крісло для води - топ! Напій залишався холодним дуже довго. Чудова якість.</p>
+                        <div class="clientContent">
+                            <h2>Ігор, Львів</h2>
+                            <p>Крісло для води - топ! Напій залишався холодним дуже довго. Чудова якість.</p>
+                        </div>
                     </div>
                     
                     <div class="client">
                         <img src="img/photo_5370875179841559075_y.jpg" alt="Марина, Одеса">
-                        <p>Марина, Одеса</p>
-                        <p>Килимок супер, дуже зручний, не гріється і виглядає чудово. Мій пес оцінив.</p>
+                        <div class="clientContent">
+                            <h2>Марина, Одеса</h2>
+                            <p>Килимок супер, дуже зручний, не гріється і виглядає чудово. Мій пес оцінив.</p>
+                        </div>
                     </div>
                     
                     <div class="client">
                         <img src="img/photo_5370875179841559074_y.jpg" alt="Руслан, Вінниця">
-                        <p>Руслан, Вінниця</p>
-                        <p>Пляжна парасолька - ідеальна для сонячних днів! Швидко встановлюється і вистачає на всю сім'ю.</p>
+                        <div class="clientContent">                                
+                            <h2>Руслан, Вінниця</h2>
+                            <p>Пляжна парасолька - ідеальна для сонячних днів! Швидко встановлюється і вистачає на всю сім'ю.</p>
+                        </div>
                     </div>
-                </div>
-                
+                </div>    
             </section>
   
         </main>
         <footer>
             <section class="order" id="order">
-                <img src="img/photo_5370875179841559087_w.jpg" loading="lazy" alt="Зробити замовлення на сайті Summer Escape">
+                <img src="img/photo_5382268886264257564_w.jpg" loading="lazy" alt="Зробити замовлення на сайті Summer Escape">
 
-                    <div class="discountInfo">
+                    <div class="discountBlock">
                         <span class="discountSlogan">Літні знижки<br>до -50%</span>
                         <span>Кількість товару обмежена!</span>
                     </div>
 
                     <div class="discountTimer">
-                        <span>До кінця акції залишилось:</span>
+                        <p>До кінця акції залишилось:</p>
                         <div class="timer">
-                            <span id="days">00</span> днів
-                            <span id="hours">00</span> годин
-                            <span id="minutes">00</span> хвилин
-                            <span id="seconds">00</span> секунд
+                            <div class="timeItem">
+                                <span id="days">00</span>
+                                <small>днів</small>
+                            </div>
+                            <div class="timeItem">
+                                <span id="hours">00</span>
+                                <small>годин</small>
+                            </div>
+                            <div class="timeItem">
+                                <span id="minutes">00</span>
+                                <small>хвилин</small>
+                            </div>
+                            <div class="timeItem">
+                                <span id="seconds">00</span>
+                                <small>секунд</small>
+                            </div>
                         </div>
                     </div>
 
@@ -267,15 +312,22 @@
                             <h2>Замовити зараз</h2>
                             <p>Залиште свої дані і наш менеджер зв'яжеться з вами найближчим часом!</p>
                         </div>
-                        <form action="#" method="post">
-                            <input type="text" id="name" name="name" placeholder="Ваше ім'я" required>
+                        <div class="formArea">
+                            <form action="#" method="post">
+                                <input type="text" id="name" name="name" placeholder="Ваше ім'я" required>
 
-                            <input type="tel" id="phone" name="phone" placeholder="+380(__) ___-__-__" required>
+                                <input type="tel" id="phone" name="phone" placeholder="+380(__) ___-__-__" required>
 
-                            <button class="submitButton" type="submit">Відправити заявку</button>
-                        </form>
-
+                                <button class="submitButton" type="submit">Відправити заявку</button>
+                            </form>
+                            <p class="privacyNote">
+                                <span aria-hidden="true"></span>
+                                <img src="img/icons/lock-closed-svgrepo-com.svg" alt="lock">
+                                Ми не передаємо ваші дані третім особам
+                            </p>
+                        </div>
                     </div>
+            </section>
 
                     <div class="footerContent">
                         <p>© 2026 Summer Escape. Всі права захищені.</p>
@@ -288,7 +340,7 @@
 
                     </div>
                 </div>
-            </section>  
+              
         </footer>
     </body>
 
