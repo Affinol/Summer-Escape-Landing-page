@@ -1552,6 +1552,22 @@ a{
     }
 }
 
+@media (min-width: 1400px) and (max-height: 750px) {
+    
+
+    .bannerContent>p:first-of-type{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+    }
+
+    .advantages{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+    }
+}
+
 
 
 
