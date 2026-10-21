@@ -6,6 +6,7 @@
 
 html{
     scroll-behavior: smooth;
+    font-size: clamp(8px, min(1.04167vw,2.225vh), 20px);
 }
 
 body{
@@ -24,20 +25,18 @@ a{
 }
 
 .banner{
+    background-image: url("img/photo_5370875179841559088_w.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 0 0 15px 15px;
     position: relative;
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
+    min-height: 100dvh;
     overflow: hidden;
     box-shadow: 0 20px 40px rgba(0,0,0,0.35);
     z-index: 2;
-}
-
-.banner img{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    border-radius: 0 0 15px 15px;
 }
 
 .bannerContent{
@@ -68,21 +67,20 @@ a{
 }
 
 .bannerContent>p:first-of-type{
-    margin-top: 2rem;
+    margin-top: 8rem;
     font-size: 1.25rem;
     color: #2CCED0;
     font-weight: 600;
 }
 
 .bannerSlogan{
-    margin-top: 2rem;
+    margin-top: clamp(2rem, 3.5vw, 4rem);
     display: flex;
     flex-direction: column;
 }
 
 .white{
     display: block;
-    font-size: 4rem;
     color: white;
     font-size: 4.5rem;
     font-weight: 800;
@@ -99,9 +97,9 @@ a{
 }
 
 .bannerContent>p:nth-of-type(2){
-    margin: 1.5rem 0 1.5rem 0;
+    margin: 2rem 0 2rem 0;
     max-width: 32.5rem;
-    font-size: 1.1rem;
+    font-size: 1.5rem;
     line-height: 1.6;
     color: #ffffff;
     margin-top: 2rem;
@@ -110,17 +108,17 @@ a{
 
 .advantages{
     display: flex;
-    gap: 20px;
+    gap: 1.25rem;
     flex-direction: row;
     align-items: center;
     justify-content: flex-start;
-    margin-top: 4rem;
+    margin-top: 6rem;
 }
 
 .advantage{
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 0.5rem;
 }
 
 .advantage svg{
@@ -138,7 +136,7 @@ a{
 
 .discountButton{
     display: inline-block;
-    margin-top: 5rem;
+    margin-top: min(7rem, 12vh);
     padding: 0.75rem 1.5rem;
     background-color: #ff7300;
     color: #ffffff;
@@ -348,20 +346,33 @@ a{
 }
 
 .clientReview{
-    max-width: 75rem;
     margin: 0 auto;
     padding: 3rem 2rem;
 }
 
 .clientWrapper{
     display: flex;
-    gap: 2rem;
+    gap: 4rem;
     padding: 0.5rem 0 1rem;
-    overflow-x: auto;
+    overflow-x: hidden;
     overflow-y: hidden;
-    scroll-behavior: smooth;
-    scroll-snap-type: x mandatory;
     scrollbar-width: none;
+    width: 80%;
+    margin: 0 auto;
+    -webkit-mask-image:linear-gradient(
+        to right,
+        transparent,
+        black 4%,
+        black 96%,
+        transparent
+    );
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 4%,
+        black 96%,
+        transparent
+    );
 }
 
 .clientWrapper::-webkit-scrollbar {
@@ -373,11 +384,11 @@ a{
     flex-direction: row;
     gap: 1rem;
     align-items: flex-start;
-    min-width: 20rem;
-    flex: 0 0 calc((100% -3rem)/3);
+    min-width: 22rem;
+    flex: 0 0 22rem;
     background: rgba(255, 255, 255, 0.8);
     border-radius: 1rem;
-    padding: 1.25rem;
+    padding: 1.5rem;
     box-shadow: 0 0.25rem 0.75rem rgba(0,0,0,0.8);
     scroll-snap-align: start;
 }
@@ -638,7 +649,6 @@ a{
     display: flex;
     align-items: center;
     gap: 3rem;
-    padding: 1.5rem, 2.5rem;
     background: #06203d;
 }
 
@@ -659,5 +669,889 @@ a{
 
 .footerPayment img {
     max-height: 2.5rem;
-    max-width: auto;
 }
+
+.successMessage {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.successMessage.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.successBox {
+    width: 380px;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+.successBox h3 {
+    color: #18b7c9;
+    margin-bottom: 15px;
+}
+
+.successBox p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.successBox button {
+    background: #18d7c9;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 28px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.successBox button:hover {
+    background: #1094a3;
+}
+
+@media(min-width: 1200px) and (max-width: 1378px) and (min-height: 900px){  
+    .bannerContent>p:first-of-type{
+        font-size:1.5rem;
+        margin-top: clamp(7rem, 12.24dvh, 14rem);
+    }
+    .bannerSlogan{
+        margin-top: clamp(5rem, 8.74dvh, 10rem);
+    }
+    .bannerContent>p:nth-of-type(2){
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+    }
+
+    .advantages{
+        margin-top: clamp(7rem, 12.24dvh, 14rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(7rem, 12.24dvh, 14rem);
+     }
+
+     .discountInfo{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+        transform: translateY(12dvh);
+    }
+
+    .order {
+
+        height: auto;
+        min-height: 70dvh;
+        
+    }
+}
+
+@media(min-width: 1100px) and (max-width: 1199px) and (min-height: 800px) and (max-height: 899px){
+    .discountInfo{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+        transform: translateY(10dvh);
+    }
+
+    .order {
+        min-height: 70dvh;
+    }
+
+    .advantages{
+        margin-top: clamp(7rem, 12.24dvh, 14rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(8rem, 13.99dvh, 16rem);
+     }
+}
+
+@media(min-width: 1100px) and (max-width: 1199px) and (min-height: 700px) and (max-height: 799px){
+    .discountInfo{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+        transform: translateY(8dvh);
+    }
+}
+
+@media(min-width: 900px) and (max-width: 1100px) and (min-height: 1200px) and (max-height: 1378px){
+    .banner{
+        background-image: url("img/photo_5427131194060512205_w_mobile.jpg");
+    }
+
+    .logoTitle{
+        font-size: 2.5rem;
+    }
+
+    .bannerContent>p:first-of-type{
+        font-size:3rem;
+        margin-top: clamp(8rem, 13.99dvh, 16rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    }
+
+    .bannerSlogan{
+        margin-top: clamp(5rem, 8.74dvh, 10rem);
+    }
+
+    .white, .blue{
+        font-size: 6rem;
+        margin-top: clamp(1rem, 1.75dvh, 2rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    }
+
+    .white{
+        margin-top: 4.5rem;
+    }
+
+    .blue{
+        text-shadow: 0 2px 10px rgba(0,0,0,0.45);
+    }
+
+    .bannerContent>p:nth-of-type(2){
+        font-size: 2.5rem;
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    }
+
+    .advantages{
+        margin-top: clamp(9rem, 15.74dvh, 18rem);
+    }
+
+    .advantage p {
+        font-size: 1.8rem;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .discountButton{
+        margin-top: clamp(7rem, 12.24dvh, 14rem);
+        font-size: 2.5rem;
+     }
+
+    .discountInfo{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+        font-size: 2rem;
+        transform: translateY(30dvh);
+    }
+
+    .discountInfo p:nth-child(2) {
+        font-size: 3rem;
+    }
+
+    .buyButton{
+        margin-top: clamp(1rem, 1.75dvh, 2rem);
+        font-size: 1.75rem;
+    }
+
+    .order {
+        min-height: 30dvh;
+    }
+
+     .discountTimer p{
+        font-size: 3rem;
+        text-shadow: 0 2px 4px rgba( 0,0,0, 0.8);
+    }
+
+    .timeItem {
+        min-width: 9rem;
+        padding: 4rem 3rem;
+    }
+
+     .discountBlock>span:last-child {
+        padding: 0;
+        margin-top: 1.5rem;
+        text-align: center;
+        font-size: 2.5rem;
+    }
+
+    .productContent {
+        position: relative;
+        top: auto;
+        width: 19rem;
+        padding: 1.5rem;
+        left: 0;
+        right: 0;
+    }
+
+    .products article:nth-child(odd) .productContent{
+        margin-left: auto;
+    }
+    .products article:nth-child(even) .productContent {
+        margin-right: auto;
+    }
+
+    .order {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        min-height: 50dvh;
+        justify-content: space-evenly;
+    }
+
+    .discountTimer {
+        transform: none;
+        align-self: center;
+    }
+
+    .discountTimer p{
+        font-size: 3rem;
+        text-shadow: 0 2px 4px rgba( 0,0,0, 0.8);
+    }
+
+    .timeItem {
+        min-width: 9rem;
+        padding: 4rem 3rem;
+    }
+
+    .timeItem span {
+        font-size: 5rem;
+    }
+
+    .discountBlock {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .discountSlogan {
+        padding: 0;
+        text-align: center;
+        font-size: 5rem;
+        text-shadow: 0 1px 3px rgba(255, 255, 255, 0.45);
+    }
+
+    .discountBlock>span:last-child {
+        padding: 0;
+        margin-top: 1.5rem;
+        text-align: center;
+        font-size: 2.5rem;
+    }
+
+    .orderForm {
+        width: 100%;
+        margin-inline: 0;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .orderInfo {
+        flex: none;
+    }
+
+    .orderInfo h2 {
+        font-size: 2.5rem;
+    }
+
+    .orderInfo p {
+        font-size: 1.5rem;
+    }
+
+    .orderForm .submitButton {
+        margin-left: 0;
+        top: 0;
+    }
+
+    .privacyNote {
+        font-size: 1.25rem;
+    }
+}
+
+@media(min-width: 700px) and (max-width: 899px) and (min-height: 1100px) and (max-height: 1199px){
+    .banner{
+        background-image: url("img/photo_5427131194060512205_w_mobile.jpg");
+    }
+
+    .logoTitle{
+        font-size: 2.5rem;
+    }
+
+    .bannerContent>p:first-of-type{
+        font-size:3rem;
+        margin-top: clamp(10rem, 17.49dvh, 20rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    }
+
+    .bannerSlogan{
+        margin-top: clamp(7rem, 12.24dvh, 14rem);
+    }
+
+    .white, .blue{
+        font-size: 6rem;
+        margin-top: clamp(1rem, 1.75dvh, 2rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    }
+
+    .white{
+        margin-top: 4.5rem;
+    }
+
+    .blue{
+        text-shadow: 0 2px 10px rgba(0,0,0,0.45);
+    }
+
+    .bannerContent>p:nth-of-type(2){
+        font-size: 2.5rem;
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    }
+
+    .advantages{
+        margin-top: clamp(7rem, 12.24dvh, 14rem);
+    }
+
+    .advantage p {
+        font-size: 1.8rem;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .discountButton{
+        margin-top: clamp(9rem, 15.74dvh, 18rem);
+        font-size: 2.5rem;
+     }
+
+    .discountInfo{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+        font-size: 2rem;
+        transform: translateY(32dvh);
+    }
+
+    .discountInfo p:nth-child(2) {
+        font-size: 3rem;
+    }
+
+    .buyButton{
+        margin-top: clamp(1rem, 1.75dvh, 2rem);
+        font-size: 2rem;
+    }
+
+    .infoCard p{
+        font-size: 1.2rem;
+    }
+
+     .discountTimer p{
+        font-size: 3rem;
+        text-shadow: 0 2px 4px rgba( 0,0,0, 0.8);
+    }
+
+    .timeItem {
+        min-width: 9rem;
+        padding: 4rem 3rem;
+    }
+
+     .discountBlock>span:last-child {
+        padding: 0;
+        margin-top: 1.5rem;
+        text-align: center;
+        font-size: 2.5rem;
+    }
+
+    .productContent {
+        position: relative;
+        top: auto;
+        width: 19rem;
+        padding: 1.5rem;
+        left: 0;
+        right: 0;
+    }
+
+    .productContent ul{
+        font-size: 1.2rem;
+    }
+
+    .products article:nth-child(odd) .productContent{
+        margin-left: auto;
+    }
+    .products article:nth-child(even) .productContent {
+        margin-right: auto;
+    }
+
+    .clientContent p{
+        font-size: 1rem;
+    }
+
+    .order {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        min-height: 50dvh;
+        justify-content: space-evenly;
+    }
+
+    .discountTimer {
+        transform: none;
+        align-self: center;
+    }
+
+    .discountTimer p{
+        font-size: 3rem;
+        text-shadow: 0 2px 4px rgba( 0,0,0, 0.8);
+    }
+
+    .timeItem {
+        min-width: 9rem;
+        padding: 4rem 3rem;
+    }
+
+    .timeItem span {
+        font-size: 5rem;
+    }
+
+    .discountBlock {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .discountSlogan {
+        padding: 0;
+        text-align: center;
+        font-size: 5rem;
+        text-shadow: 0 1px 3px rgba(255, 255, 255, 0.45);
+    }
+
+    .discountBlock>span:last-child {
+        padding: 0;
+        margin-top: 1.5rem;
+        text-align: center;
+        font-size: 2.5rem;
+    }
+
+    .orderForm {
+        width: 100%;
+        margin-inline: 0;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .orderInfo {
+        flex: none;
+    }
+
+    .orderInfo h2 {
+        font-size: 2.5rem;
+    }
+
+    .orderInfo p {
+        font-size: 1.5rem;
+    }
+
+    .orderForm .submitButton {
+        margin-left: 0;
+        top: 0;
+    }
+
+    .privacyNote {
+        font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 700px) and (max-width: 899px) and (min-height: 300px) and (max-height: 459px) {
+     .bannerContent>p:first-of-type{
+        font-size: 1.5rem;
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+    }
+
+    .bannerSlogan{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+    }
+
+    .advantages{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+     }
+
+     .discountInfo{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+        transform: translateY(1dvh);
+    }
+}
+
+@media (min-width: 900px) and (max-width: 1099px) and (min-height: 300px) and (max-height: 459px) {
+    .bannerContent>p:first-of-type{
+        font-size: 1.5rem;
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+    }
+
+    .bannerSlogan{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+    }
+
+    .advantages{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+     }
+
+     .discountInfo{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+        transform: translateY(1dvh);
+    }
+}
+
+@media(max-width: 460px) {
+
+    .banner{
+        background-image: url("img/photo_5427131194060512205_w_mobile.jpg");
+    }
+
+    .logoTitle{
+        font-size: 2.5rem;
+    }
+
+    .bannerContent>p:first-of-type{
+        font-size:3rem;
+        margin-top: clamp(5rem, 8.74dvh, 10rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    }
+
+    .bannerSlogan{
+        margin-top: clamp(4rem, 5dvh, 6rem);
+    }
+
+    .white, .blue{
+        font-size: 6rem;
+        margin-top: clamp(1rem, 1.75dvh, 2rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    }
+
+    .white{
+        margin-top: 4.5rem;
+    }
+
+    .blue{
+        text-shadow: 0 2px 10px rgba(0,0,0,0.45);
+    }
+
+    .bannerContent>p:nth-of-type(2){
+        font-size: 2.25rem;
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    }
+
+    .advantages{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0,1fr));
+        gap: 1.5rem;
+        background: radial-gradient(
+            ellipse at center,
+            rgba(0,0,0,0.6) 0%,
+            rgba(0,0,0,0.3) 45%,
+            transparent 100%
+        );
+    }
+
+    .advantage p {
+        font-size: 1.8rem;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .discountButton{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+        font-size: 2.5rem;
+     }
+
+    .discountInfo{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+        transform: translateY(2dvh);
+    }
+
+    .buyButton{
+        margin-top: clamp(1rem, 2dvh, 15rem);
+        font-size: 1.5rem;
+    }
+
+    .productContent {
+        position: relative;
+        top: auto;
+        width: 19rem;
+        padding: 1.5rem;
+        left: 0;
+        right: 0;
+    }
+
+    .products article:nth-child(odd) .productContent{
+        margin-left: auto;
+    }
+    .products article:nth-child(even) .productContent {
+        margin-right: auto;
+    }
+
+    .order {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        min-height: 70dvh;
+        justify-content: space-evenly;
+    }
+
+    .discountTimer {
+        transform: none;
+        align-self: center;
+    }
+
+    .discountTimer p{
+        font-size: 3rem;
+        text-shadow: 0 2px 4px rgba( 0,0,0, 0.8);
+    }
+
+    .timeItem {
+        min-width: 9rem;
+        padding: 4rem 3rem;
+    }
+
+    .timeItem span {
+        font-size: 5rem;
+    }
+
+    .discountBlock {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .discountSlogan {
+        padding: 0;
+        text-align: center;
+        font-size: 5rem;
+        text-shadow: 0 1px 3px rgba(255, 255, 255, 0.45);
+    }
+
+    .discountBlock>span:last-child {
+        padding: 0;
+        margin-top: 1.5rem;
+        text-align: center;
+        font-size: 2.5rem;
+    }
+
+    .orderForm {
+        width: 100%;
+        margin-inline: 0;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .orderInfo {
+        flex: none;
+    }
+
+    .orderInfo h2 {
+        font-size: 2.5rem;
+    }
+
+    .orderInfo p {
+        font-size: 1.5rem;
+    }
+
+    .formArea form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .orderForm .submitButton {
+        margin-left: 0;
+        top: 0;
+    }
+
+    .privacyNote {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 460px) and (max-height: 960px){
+    .advantages{
+        margin-top: clamp(7rem, 12.24dvh, 14rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(5rem, 8.74dvh, 10rem);
+     }
+
+    .infoCard p{
+        font-size: 1.2rem;
+     }
+}
+
+@media (max-width: 460px) and (max-height: 915px){
+    .advantages{
+        margin-top: clamp(5rem, 8.74dvh, 10rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(5rem, 8.74dvh, 10rem);
+     }
+}
+
+@media (max-width: 460px) and (max-height: 860px) {
+    .bannerContent>p:first-of-type{
+        margin-top: clamp(4rem, 7dvh, 8rem);
+    }
+
+    .discountInfo{
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        transform: translateY(2dvh);
+    }
+
+    .advantages{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+     }
+}
+@media (max-width: 460px) and (max-height: 780px){
+    .bannerContent>p:first-of-type{
+        font-size: 2.5rem;
+        margin-top: clamp(4rem, 7dvh, 8rem);
+    }
+
+    .white, .blue{
+        font-size: 5rem;
+    }
+
+    .white {
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+    }
+
+    .blue{
+        margin-top: 2.5rem;
+    }
+
+    .advantages{
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        gap: 1.5rem;
+    }
+
+    .advantage p {
+        font-size: 1.75rem;
+    }
+    
+    .discountButton{
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        font-size: 1.75rem;
+     }
+
+     .discountInfo{
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        transform: translateY(1dvh);
+    }
+
+    .order {
+        min-height: 90dvh;
+    }
+
+}
+
+@media (max-width: 460px) and (max-height: 700px) {
+    .bannerContent>p:first-of-type{
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+        font-size: 2rem;
+    }
+
+    .white, .blue {
+        font-size: 5rem;
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+    }
+
+    .blue{
+        margin-top:clamp(1rem, 1.75dvh, 2rem)
+    }
+
+    .bannerContent>p:nth-of-type(2){
+        font-size: 2rem;
+        margin-top: clamp(4rem, 7dvh, 8rem);
+    }
+
+    .advantages{
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+        gap: 1.5rem;
+    }
+
+    .advantage p {
+        font-size: 1.6rem;
+    }
+
+     .discountInfo{
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+        transform: translateX(2.5dvh);
+        font-size:1.1rem;
+        padding: 1.2rem;
+    }
+
+    .discountButton{
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        font-size: 2.5rem;
+    }
+
+    .order {
+        min-height: 100dvh;
+    }
+
+}
+
+@media (max-width: 700px) and (max-height: 400px){
+    .bannerContent>p:first-of-type{
+        margin-top: clamp(4rem, 7dvh, 8rem);
+    }
+
+    .discountInfo{
+        margin-top: clamp(4rem, 7dvh, 8rem);
+        transform: translateY(2dvh);
+    }
+
+    .advantages{
+        margin-top: clamp(3rem, 5.25dvh, 6rem);
+    }
+
+    .discountButton{
+        margin-top: clamp(4rem, 9dvh, 10rem);
+     }
+
+     .bannerSlogan{
+        margin-top: clamp(2rem, 3.5dvh, 4rem);
+    }
+
+    .orderForm {
+        width: 100%;
+        margin-inline: 0;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .orderInfo {
+        flex: none;
+    }
+
+    .orderInfo h2 {
+        font-size: 2.5rem;
+    }
+
+    .orderInfo p {
+        font-size: 1.2rem;
+    }
+
+    .orderForm .submitButton {
+        margin-left: 0;
+        top: 0;
+    }
+
+    .privacyNote {
+        font-size: 1rem;
+    }
+}
+
+
+
+
